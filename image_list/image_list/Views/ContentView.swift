@@ -1,0 +1,23 @@
+//
+//  ContentView.swift
+//  image_list
+//
+//  Created by ddukk17 on 11.08.25.
+//
+
+import SwiftUI
+
+
+struct ContentView: View {
+    var body: some View {
+        LandmarkList()
+    }
+}
+
+
+struct ContentView_Previews:
+    PreviewProvider{
+    static var previews:some View{
+        LandmarkList()
+    }
+}
